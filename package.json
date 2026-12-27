@@ -21,7 +21,7 @@
     "@actions/github": "6.0.1",
     "@conventional-commits/parser": "0.4.1",
     "lodash": "4.17.21",
-    "semver": "7.7.3"
+    "semver": "7.8.6"
   },
   "devDependencies": {
     "@vercel/ncc": "0.38.4",
